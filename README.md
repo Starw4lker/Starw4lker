@@ -3,7 +3,7 @@
 
 **Artist. Author. Architect.**
 
-I build tools for sovereignty, embodiment, and local AI. The modern tech landscape is centralized, extractive, and optimized for the the algorithmic loop. My work is the architectural inversion of that.
+I build tools for sovereignty, embodiment, and local AI. The modern tech landscape is centralized, extractive, and optimized for the algorithmic loop. My work is the architectural inversion of that.
 
 ### 🛡️ The Mission: Project Looking Glass
 I am building an open-source ecosystem that allows practitioners to run sovereign, local AI models and navigate their own frequency. No corporate guardrails, no token limits, no data scraping, and no algorithmic manipulation.
